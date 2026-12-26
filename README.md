@@ -23,6 +23,12 @@
     </thead>
     <tbody>
       <tr>
+        <td><strong>Enmanuel Auto Miami</strong></td>
+        <td>Laravel, PostgreSQL, React, TypeScript</td>
+        <td>Catálogo de vehículos con filtros y galerías, panel de inventario y API para consultas, citas y ventas.</td>
+        <td><a href="https://github.com/EliezerRc0/enmanuel-auto" target="_blank">Ver Proyecto</a></td>
+      </tr>
+      <tr>
         <td><strong>Sistema de Gestión de Inventarios</strong></td>
         <td>ASP.NET, SQL Server, React.js</td>
         <td>Solución integral para gestionar inventarios con generación de reportes y exportación de datos.</td>
